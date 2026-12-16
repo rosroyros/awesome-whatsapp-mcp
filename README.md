@@ -120,6 +120,7 @@ still shows success.
 ## Use it on your phone
 
 - [WhatsApp Home Screen widget with Claude](https://wa2agent.link/guides/whatsapp-widget): connect a WhatsApp MCP server to Claude, then ask for a widget of what needs you. Works with any connector Claude can call; read-only connectors let it refresh by itself.
+- [whatsapp-widget skill](https://github.com/rosroyros/wa2agent-skills/tree/main/skills/whatsapp-widget): a Claude skill that builds an iPhone or iPad widget of what needs you on WhatsApp (questions, changed plans, deadlines) plus chat summaries, styled like iOS. Made for the wa2agent connector. In our tests Claude built a correct widget 30 times out of 30 with the skill, 21 without. Disclosure: built by this list's maintainer. Install: `npx skills add rosroyros/wa2agent-skills --skill whatsapp-widget`.
 
 ## Manual route (free)
 
