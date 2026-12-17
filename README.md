@@ -129,6 +129,13 @@ app (Without media), then give the file to your assistant, or use the
 [free export skill](#free-skill-read-a-whatsapp-chat-export). Safe and free,
 but a one-time snapshot with no new messages.
 
+To let an MCP client (Claude Desktop, Cursor and others) search a saved export
+without uploading it, [chat-export-mcp](https://github.com/martincrescenzo-dotcom/chat-export-mcp)
+is a local, read-only MCP server that reads WhatsApp `.txt` exports (and
+Telegram and Discord exports): keyword and sender filters, per-sender stats.
+One Python file, standard library only, offline; MIT. Disclosure: built by the
+author of this pull request.
+
 ## Risks
 
 - **Account bans.** WhatsApp says linking an account to unofficial clients
