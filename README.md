@@ -116,6 +116,7 @@ still shows success.
 | [n8n](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.whatsapp/) | WhatsApp Business Cloud node and trigger; workflows can be exposed through n8n's MCP Server Trigger. | Reads and sends | Wherever your workflow saves it | Self-hosted or n8n Cloud | Free community edition; Cloud is paid |
 | [Zapier](https://zapier.com/mcp/whatsapp-business) | WhatsApp Business workflows; MCP actions for sending. | Mostly sends; incoming via triggers | Zapier task history | Hosted | Paid plan for this integration |
 | [OpenClaw](https://docs.openclaw.ai/channels/whatsapp) | Agent gateway with a native WhatsApp channel that routes messages to your agent and sends replies. Linked device. | Reads and sends | Your gateway | Self-hosted | MIT |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - | Freemium |
 
 ## Use it on your phone
 
