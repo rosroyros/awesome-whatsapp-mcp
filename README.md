@@ -59,6 +59,7 @@ about $4–6 a month). Your message history stays with you.
 | [delltrak/wamcp](https://github.com/delltrak/wamcp) | TypeScript server with two backends: WhatsApp Web or the Business Cloud API. | Reads and sends | Your server | Your server, Docker + Redis | MIT (per README) |
 | [WAHA MCP](https://waha.devlike.pro/docs/apps/mcp/) | Self-hosted WhatsApp HTTP API with a built-in MCP app and scoped keys. | Reads and sends | Your server | Your server, Docker | Apache-2.0 |
 | [lemon03390/WhatTheBridge](https://github.com/lemon03390/WhatTheBridge) | Gateway in front of the StephanMeijer/whatsapp-mcp bridge: a connector link for each assistant, each with its own level, and a `whats_new` tool that keeps where each assistant stopped reading. Docs in English and Traditional Chinese. | Read only by default; sends at the level `full` | Your computer | Your computer or server, Docker Compose | Apache-2.0 (bridge: MPL-2.0) |
+| [airalabs-hq/waconnect](https://github.com/airalabs-hq/waconnect) | Single pure-Go binary (`CGO_ENABLED=0`) with 9 consolidated tools, inline QR/phone pairing, SQLite FTS5 search, inline PDF/video/HD image viewing, local Whisper transcription, native 1:1 VoIP calling with dual-track recording, and a terminal-only blocklist/allowlist/`send_allowlist` privacy firewall. | Reads and sends (or `--mode read_only`, or `allowlist` / `send_allowlist`) | Your computer (local SQLite FTS5) | Your computer or server (macOS, Linux, Windows, Docker) | MIT |
 
 ## Hosted services (personal account)
 
